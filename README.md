@@ -66,7 +66,7 @@ We use the **FERAC (Facial Emotion Recognition — Autistic Children)** dataset.
 ## Installation
 
 ```bash
-git clone https://github.com/[authors]/LViT-ViG-ASD-FER.git
+git clone https://github.com/AkrishtSingh07/LViT-ViG-ASD-FER.git
 cd LViT-ViG-ASD-FER
 pip install -r requirements.txt
 ```
